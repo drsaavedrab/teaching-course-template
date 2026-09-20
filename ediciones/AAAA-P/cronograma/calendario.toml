@@ -15,6 +15,10 @@ dias_clase = ["martes", "jueves"]
 # Formato breve mostrado en el cronograma.
 formato_fecha = "breve"
 
+# Controla si la tabla muestra una columna independiente para la sesión.
+# Usa false cuando el curso tiene una sola sesión semanal.
+mostrar_sesion = true
+
 
 # ============================================================
 # EXCEPCIONES

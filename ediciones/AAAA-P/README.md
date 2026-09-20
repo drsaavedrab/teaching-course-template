@@ -5,7 +5,7 @@ Esta carpeta es el molde de una ejecución concreta del curso. Al crear el repos
 ## Contenido
 
 - `semestre.tex`: periodo, grupo, salón y horario.
-- `cronograma/calendario.toml`: fechas, días de clase y excepciones.
+- `cronograma/calendario.toml`: fechas, días de clase, excepciones y visibilidad de la columna «Sesión».
 - `cronograma/contenidos.toml`: temas, lecturas y actividades por sesión.
 - `operacion/estado.toml`: situación real, próxima sesión y aviso posterior a clase.
 - `operacion/bienvenida.toml`: contenido y enlace del correo inicial.
